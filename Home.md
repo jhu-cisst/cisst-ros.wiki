@@ -48,3 +48,4 @@ For a complete list of supported command see the next table:
 
 ## TODO
 * Add support for required interface 
+* Pass a default rosData type, such that we can pass information like header.frame_id
