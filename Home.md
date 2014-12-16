@@ -8,16 +8,7 @@ cisst_ros_bridge depends on CISST library.
 
 ## Install
 
-```sh
-# clone cisst-ros 
-$ cd /PATH/TO/CATKIN_WS/src  
-$ git clone git@github.com:jhu-cisst/cisst-ros.git
-
-# catkin make 
-$ cd ..
-$ catkin_make    # you may need to specify cisst build path using cmake 
-                 # default cisst_DIR path: PATH/TO/CISST/build/cisst/
-```
+Check README.md in repository https://github.com/jhu-cisst/cisst-ros
 
 ## Run Example 
 
