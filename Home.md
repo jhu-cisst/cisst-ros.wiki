@@ -38,5 +38,6 @@ For a complete list of supported command see the next table:
 
 
 ## TODO
+* Update version number in all 3 packages and create a release, all development should be in devel branch
 * Add support for required interface 
 * Pass a default rosData type, such that we can pass information like header.frame_id
