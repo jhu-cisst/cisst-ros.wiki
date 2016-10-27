@@ -27,8 +27,8 @@ For a complete list of supported command see the next table:
 | Cisst        | ROS           | Function |
 | :------------- |:-------------| :-----|
 | ReadCommand   | Publisher     | AddPublisherFromReadCommand |
-| EventVoid     | Publisher     | AddPublisherFromEventWrite |
-| EventWrite   | Publisher      | AddPublisherFromEventVoid   |
+| EventVoid     | Publisher     | AddPublisherFromEventVoid |
+| EventWrite   | Publisher      | AddPublisherFromEventWrite   |
 
 
 
